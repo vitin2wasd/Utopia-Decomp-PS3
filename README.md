@@ -1,3 +1,4 @@
+# OG DESCRIPTION
 # SUtopia - Sonic Utopia ReDecompiled
 
 After 10 months...Sonic Utopia has been ReDecompiled with a newer version of AssetRipper!
@@ -14,7 +15,8 @@ Different Unity version! - The legacy decomp uses 2019.4.17f1 (i think), while t
 
 # Ports
 
-* None yet.
+* Xbox 360.
+* THIS ONE(test)
 
 # Requirements
 
@@ -25,7 +27,7 @@ Different Unity version! - The legacy decomp uses 2019.4.17f1 (i think), while t
 * [Visual Studio Code](https://code.visualstudio.com) (ONLY IF YOU'RE GOING TO EDIT THE CODE)
 
 # Credits
-
+* [ghbbeep (Fancy gentleman)]- The xbox360 port
 * [SnesFX/Koi (me!)](https://twitter.com/maybekoi_) - Decompilation
 
 * Sonic Utopia Devs - Making the amazing fangame!
