@@ -1,0 +1,21 @@
+void main
+(
+	float3 normal : TEXCOORD0,
+	float2 texcoord : TEXCOORD1,
+
+	uniform float3 lightDir,
+	uniform float3 tint,
+	uniform float ambient,
+	uniform float lightColor,
+
+	uniform sampler2D texture,
+
+	out float4 oColor
+)
+{
+	float3 N = normalize(normal);
+	float3 col = tex2D(texture, texcoord).xyz * tint;
+	float dif = max(dot(N, lightDir), 0.0f);
+	float3 lit = col * (ambient + lightColor * dif);
+	oColor = float4(lit, 1.0f);
+}
