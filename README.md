@@ -31,3 +31,6 @@ Different Unity version! - The legacy decomp uses 2019.4.17f1 (i think), while t
 * [SnesFX/Koi (me!)](https://twitter.com/maybekoi_) - Decompilation
 
 * Sonic Utopia Devs - Making the amazing fangame!
+
+#AI Usage
+This port was made with ai but is being tested on my ps3 by me.
