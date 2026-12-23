@@ -32,5 +32,5 @@ Different Unity version! - The legacy decomp uses 2019.4.17f1 (i think), while t
 
 * Sonic Utopia Devs - Making the amazing fangame!
 
-#AI Usage
+# AI Usage
 This port was made with ai but is being tested on my ps3 by me.
